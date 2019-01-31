@@ -1,0 +1,1 @@
+![Tipos de endometriosis](https://github.com/UR-INFORM-GRADO-ENF/Endometriosis/blob/master/Captura2.PNG)
