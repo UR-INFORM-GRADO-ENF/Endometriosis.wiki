@@ -1,0 +1,1 @@
+![Tratamiento](https://github.com/UR-INFORM-GRADO-ENF/Endometriosis/blob/master/Captura5.PNG)
