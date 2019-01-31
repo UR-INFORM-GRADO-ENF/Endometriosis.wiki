@@ -1,4 +1,4 @@
-
+![El útero](https://github.com/UR-INFORM-GRADO-ENF/Endometriosis/blob/master/Captura.PNG)
 
 Descripción:
 El útero esta formado por 3 capas:
