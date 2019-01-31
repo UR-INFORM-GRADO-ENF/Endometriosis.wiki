@@ -1,0 +1,1 @@
+![Síntomas](https://github.com/UR-INFORM-GRADO-ENF/Endometriosis/blob/master/Captura4.PNG)
