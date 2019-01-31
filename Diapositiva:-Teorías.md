@@ -1,0 +1,1 @@
+![Teorías](https://github.com/UR-INFORM-GRADO-ENF/Endometriosis/blob/master/Captura3.PNG)
